@@ -1,0 +1,1409 @@
+{
+  "checks": {
+    "days": 221,
+    "first_day": "2023-01-01",
+    "last_day": "2023-08-09",
+    "products": 41,
+    "blanks": 0,
+    "negatives": 0,
+    "missing_days": 0,
+    "never_issued": [
+      "POV005L04P"
+    ]
+  },
+  "weeks": 31,
+  "products": [
+    {
+      "product": "SOS005L04P",
+      "label": "SOS 5L x4",
+      "group": "S",
+      "orders": 28002.1044,
+      "share": 0.2356,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 2.7452,
+      "longest": 10,
+      "matched": 27570.5876,
+      "before": 0.0,
+      "open": 431.5168,
+      "need_factory": 251.6936,
+      "need_plan": 547.3986,
+      "week": 823.4944
+    },
+    {
+      "product": "SOS001L12P",
+      "label": "SOS 1L x12",
+      "group": "S",
+      "orders": 18292.506,
+      "share": 0.1539,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 2.477,
+      "longest": 9,
+      "matched": 18025.5257,
+      "before": 0.0,
+      "open": 266.9803,
+      "need_factory": 50.4693,
+      "need_plan": 224.661,
+      "week": 517.8297
+    },
+    {
+      "product": "SOS002L09P",
+      "label": "SOS 2L x9",
+      "group": "S",
+      "orders": 17289.7932,
+      "share": 0.1455,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 3.5765,
+      "longest": 14,
+      "matched": 16980.5151,
+      "before": 0.0,
+      "open": 309.2781,
+      "need_factory": 963.9465,
+      "need_plan": 431.6819,
+      "week": 488.6906
+    },
+    {
+      "product": "ATN01K24P",
+      "label": "ATN 1kg x24",
+      "group": "A",
+      "orders": 15344.9948,
+      "share": 0.1291,
+      "plants": [
+        1901,
+        1903,
+        1911,
+        1912,
+        1914,
+        1915,
+        1916,
+        1917,
+        1918,
+        1919,
+        1920,
+        1921,
+        1922
+      ],
+      "wait": 2.1272,
+      "longest": 9,
+      "matched": 15271.5063,
+      "before": 0.0,
+      "open": 73.4885,
+      "need_factory": 541.0899,
+      "need_plan": 441.8692,
+      "week": 461.646
+    },
+    {
+      "product": "SOS500M24P",
+      "label": "SOS 500ml x24",
+      "group": "S",
+      "orders": 6911.526,
+      "share": 0.0582,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 2.0282,
+      "longest": 8,
+      "matched": 6889.359,
+      "before": 0.0,
+      "open": 22.1671,
+      "need_factory": 156.0218,
+      "need_plan": 93.434,
+      "week": 193.1648
+    },
+    {
+      "product": "AT5X5K",
+      "label": "AT 5x5kg",
+      "group": "A",
+      "orders": 4456.28,
+      "share": 0.0375,
+      "plants": [
+        1903,
+        1911,
+        1912,
+        1914,
+        1915,
+        1916,
+        1917,
+        1918,
+        1919,
+        1920,
+        1921,
+        1922
+      ],
+      "wait": 1.9568,
+      "longest": 9,
+      "matched": 4436.51,
+      "before": 74.7935,
+      "open": 19.77,
+      "need_factory": 196.865,
+      "need_plan": 149.8929,
+      "week": 121.8211
+    },
+    {
+      "product": "POV001L24P",
+      "label": "POV 1L x24",
+      "group": "P",
+      "orders": 3871.8826,
+      "share": 0.0326,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 2.4071,
+      "longest": 8,
+      "matched": 3862.1965,
+      "before": 3.0576,
+      "open": 9.686,
+      "need_factory": 96.8822,
+      "need_plan": 108.2574,
+      "week": 130.1355
+    },
+    {
+      "product": "MAR01K24P",
+      "label": "MAR 1kg x24",
+      "group": "M",
+      "orders": 3693.3121,
+      "share": 0.0311,
+      "plants": [
+        1903,
+        1911,
+        1912,
+        1914,
+        1915,
+        1916,
+        1917,
+        1918,
+        1919,
+        1920,
+        1921,
+        1922
+      ],
+      "wait": 2.9616,
+      "longest": 10,
+      "matched": 3666.1572,
+      "before": 0.0,
+      "open": 27.155,
+      "need_factory": 85.8963,
+      "need_plan": 119.3304,
+      "week": 117.0916
+    },
+    {
+      "product": "ATN02K12P",
+      "label": "ATN 2kg x12",
+      "group": "A",
+      "orders": 3288.1821,
+      "share": 0.0277,
+      "plants": [
+        1903,
+        1911,
+        1912,
+        1916,
+        1917,
+        1918,
+        1920,
+        1921,
+        1922
+      ],
+      "wait": 4.0409,
+      "longest": 16,
+      "matched": 3199.1145,
+      "before": 0.0,
+      "open": 89.0676,
+      "need_factory": 152.4536,
+      "need_plan": 137.6253,
+      "week": 96.2914
+    },
+    {
+      "product": "SOS003L04P",
+      "label": "SOS 3L x4",
+      "group": "S",
+      "orders": 2474.8063,
+      "share": 0.0208,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 3.4774,
+      "longest": 11,
+      "matched": 2445.2274,
+      "before": 0.0,
+      "open": 29.5789,
+      "need_factory": 123.7251,
+      "need_plan": 70.5661,
+      "week": 77.1954
+    },
+    {
+      "product": "POV500M24P",
+      "label": "POV 500ml x24",
+      "group": "P",
+      "orders": 2179.6429,
+      "share": 0.0183,
+      "plants": [
+        2103,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 2.2237,
+      "longest": 8,
+      "matched": 2174.2157,
+      "before": 2.5771,
+      "open": 5.4272,
+      "need_factory": 48.2009,
+      "need_plan": 64.5862,
+      "week": 72.9974
+    },
+    {
+      "product": "POV002L09P",
+      "label": "POV 2L x9",
+      "group": "P",
+      "orders": 1988.0242,
+      "share": 0.0167,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 3.5007,
+      "longest": 12,
+      "matched": 1980.9317,
+      "before": 0.131,
+      "open": 7.0925,
+      "need_factory": 93.1039,
+      "need_plan": 98.3639,
+      "week": 70.6334
+    },
+    {
+      "product": "POP001L12P",
+      "label": "POP 1L x12",
+      "group": "P",
+      "orders": 1786.2172,
+      "share": 0.015,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 11.4323,
+      "longest": 29,
+      "matched": 1728.7889,
+      "before": 0.0,
+      "open": 57.4283,
+      "need_factory": 5.0887,
+      "need_plan": 95.0489,
+      "week": 49.6879
+    },
+    {
+      "product": "SOS008L02P",
+      "label": "SOS 8L x2",
+      "group": "S",
+      "orders": 1299.3197,
+      "share": 0.0109,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2117,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 5.4259,
+      "longest": 13,
+      "matched": 1245.4518,
+      "before": 0.0,
+      "open": 53.8678,
+      "need_factory": 79.3629,
+      "need_plan": 38.5272,
+      "week": 37.1024
+    },
+    {
+      "product": "POP001L12P.1",
+      "label": "POP 1L x12 (second)",
+      "group": "P",
+      "orders": 1279.2125,
+      "share": 0.0108,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 3.2982,
+      "longest": 11,
+      "matched": 1268.2816,
+      "before": 0.0,
+      "open": 10.9309,
+      "need_factory": 25.5965,
+      "need_plan": 32.3358,
+      "week": 43.7607
+    },
+    {
+      "product": "POV005L04P",
+      "label": "POV 5L x4",
+      "group": "P",
+      "orders": 1225.8974,
+      "share": 0.0103,
+      "plants": [
+        2103,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121
+      ],
+      "wait": 2.8137,
+      "longest": 9,
+      "matched": 1214.6862,
+      "before": 0.0546,
+      "open": 11.2112,
+      "need_factory": 21.6034,
+      "need_plan": 74.0563,
+      "week": 43.1016
+    },
+    {
+      "product": "SE500G24P",
+      "label": "SE 500g x24",
+      "group": "S",
+      "orders": 904.1336,
+      "share": 0.0076,
+      "plants": [
+        1903,
+        1911,
+        1912,
+        1914,
+        1915,
+        1916,
+        1917,
+        1918,
+        1919,
+        1920,
+        1921,
+        1922
+      ],
+      "wait": 2.4938,
+      "longest": 10,
+      "matched": 896.4652,
+      "before": 17.0655,
+      "open": 7.6685,
+      "need_factory": 36.2481,
+      "need_plan": 17.0562,
+      "week": 26.7051
+    },
+    {
+      "product": "POP500M24P",
+      "label": "POP 500ml x24",
+      "group": "P",
+      "orders": 713.8186,
+      "share": 0.006,
+      "plants": [
+        2103,
+        2111,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 4.0458,
+      "longest": 10,
+      "matched": 705.7378,
+      "before": 0.0,
+      "open": 8.0808,
+      "need_factory": 8.594,
+      "need_plan": 25.0319,
+      "week": 25.181
+    },
+    {
+      "product": "MAR02K12P",
+      "label": "MAR 2kg x12",
+      "group": "M",
+      "orders": 634.5321,
+      "share": 0.0053,
+      "plants": [
+        1903,
+        1911,
+        1912
+      ],
+      "wait": 13.1151,
+      "longest": 40,
+      "matched": 558.626,
+      "before": 0.0,
+      "open": 75.9061,
+      "need_factory": 68.8302,
+      "need_plan": 19.0873,
+      "week": 18.841
+    },
+    {
+      "product": "POP002L09P",
+      "label": "POP 2L x9",
+      "group": "P",
+      "orders": 603.3737,
+      "share": 0.0051,
+      "plants": [
+        2103,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122
+      ],
+      "wait": 4.9941,
+      "longest": 15,
+      "matched": 592.2352,
+      "before": 0.0,
+      "open": 11.1384,
+      "need_factory": 37.7887,
+      "need_plan": 14.7171,
+      "week": 21.1622
+    },
+    {
+      "product": "MASR025K",
+      "label": "MASR 25kg",
+      "group": "M",
+      "orders": 574.675,
+      "share": 0.0048,
+      "plants": [
+        1903,
+        1911,
+        1912,
+        1914,
+        1919,
+        1920
+      ],
+      "wait": 16.528,
+      "longest": 35,
+      "matched": 489.85,
+      "before": 3.3,
+      "open": 84.825,
+      "need_factory": 57.225,
+      "need_plan": 21.7146,
+      "week": 16.7891
+    },
+    {
+      "product": "SOS250M48P",
+      "label": "SOS 250ml x48",
+      "group": "S",
+      "orders": 527.8003,
+      "share": 0.0044,
+      "plants": [
+        2111,
+        2112,
+        2114,
+        2115,
+        2117,
+        2119,
+        2120
+      ],
+      "wait": 5.0374,
+      "longest": 19,
+      "matched": 518.7795,
+      "before": 1.2365,
+      "open": 9.0208,
+      "need_factory": 54.3941,
+      "need_plan": 13.2831,
+      "week": 14.027
+    },
+    {
+      "product": "POPF01L12P",
+      "label": "POPF 1L x12",
+      "group": "P",
+      "orders": 437.2368,
+      "share": 0.0037,
+      "plants": [
+        2103,
+        2115,
+        2118,
+        2121
+      ],
+      "wait": 6.0141,
+      "longest": 20,
+      "matched": 417.6036,
+      "before": 1.4951,
+      "open": 19.6332,
+      "need_factory": 10.1447,
+      "need_plan": 15.3795,
+      "week": 11.315
+    },
+    {
+      "product": "POP005L04P",
+      "label": "POP 5L x4",
+      "group": "P",
+      "orders": 287.4872,
+      "share": 0.0024,
+      "plants": [
+        2103,
+        2112,
+        2114,
+        2115,
+        2116,
+        2117,
+        2120,
+        2121
+      ],
+      "wait": 4.1148,
+      "longest": 14,
+      "matched": 278.642,
+      "before": 0.0,
+      "open": 8.8452,
+      "need_factory": 6.1698,
+      "need_plan": 11.6469,
+      "week": 9.7766
+    },
+    {
+      "product": "SOP001L12P",
+      "label": "SOP 1L x12",
+      "group": "S",
+      "orders": 224.7146,
+      "share": 0.0019,
+      "plants": [
+        2103,
+        2111,
+        2114,
+        2115,
+        2117,
+        2121
+      ],
+      "wait": 11.0361,
+      "longest": 28,
+      "matched": 214.6866,
+      "before": 0.0,
+      "open": 10.028,
+      "need_factory": 2.7407,
+      "need_plan": 3.3278,
+      "week": 5.9555
+    },
+    {
+      "product": "ATWWP001K24P",
+      "label": "ATWWP 1kg x24",
+      "group": "A",
+      "orders": 221.3695,
+      "share": 0.0019,
+      "plants": [
+        1901,
+        1911,
+        1912,
+        1914,
+        1915,
+        1917,
+        1918,
+        1920,
+        1921
+      ],
+      "wait": 3.4905,
+      "longest": 41,
+      "matched": 217.2736,
+      "before": 8.1164,
+      "open": 4.0959,
+      "need_factory": 42.3656,
+      "need_plan": 16.5889,
+      "week": 6.4574
+    },
+    {
+      "product": "MAHS025K",
+      "label": "MAHS 25kg",
+      "group": "M",
+      "orders": 147.0,
+      "share": 0.0012,
+      "plants": [
+        1914,
+        1919,
+        1920,
+        1922
+      ],
+      "wait": 7.098,
+      "longest": 24,
+      "matched": 142.025,
+      "before": 0.4,
+      "open": 4.975,
+      "need_factory": 0.85,
+      "need_plan": 6.9208,
+      "week": 4.8815
+    }
+  ],
+  "limit": {
+    "P": 950.8335,
+    "M": 255.497,
+    "S": 4324.0702,
+    "A": 1559.9
+  },
+  "factory": {
+    "early": {
+      "opening": 0.6134,
+      "stock": 0.6879,
+      "swing": 1309.7681,
+      "busiest": 6272.0089,
+      "made": 48705.1611
+    },
+    "late": {
+      "opening": 1.3895,
+      "stock": 0.6179,
+      "swing": 1178.0228,
+      "busiest": 4749.0101,
+      "made": 31469.0727
+    },
+    "all": {
+      "opening": 0.9177,
+      "stock": 0.8403,
+      "swing": 1320.1485,
+      "busiest": 6272.0089,
+      "made": 80174.2338
+    }
+  },
+  "tries": [
+    {
+      "learn": 0.1,
+      "react": 0.25,
+      "early": {
+        "opening": 0.8684,
+        "stock": 1.1494,
+        "swing": 315.3211,
+        "busiest": 4999.7406,
+        "made": 50257.7748
+      },
+      "late": {
+        "opening": 1.0157,
+        "stock": 0.8722,
+        "swing": 311.0134,
+        "busiest": 3286.3015,
+        "made": 31451.5381
+      },
+      "all": {
+        "opening": 1.0749,
+        "stock": 1.5904,
+        "swing": 316.1967,
+        "busiest": 4999.7406,
+        "made": 81709.3129
+      }
+    },
+    {
+      "learn": 0.1,
+      "react": 0.5,
+      "early": {
+        "opening": 0.7793,
+        "stock": 0.977,
+        "swing": 582.4163,
+        "busiest": 5222.4112,
+        "made": 49059.5463
+      },
+      "late": {
+        "opening": 1.0346,
+        "stock": 0.816,
+        "swing": 551.3083,
+        "busiest": 3879.685,
+        "made": 32033.2927
+      },
+      "all": {
+        "opening": 0.9254,
+        "stock": 1.1975,
+        "swing": 573.186,
+        "busiest": 5222.4112,
+        "made": 81092.839
+      }
+    },
+    {
+      "learn": 0.1,
+      "react": 0.75,
+      "early": {
+        "opening": 0.6973,
+        "stock": 0.8443,
+        "swing": 910.8358,
+        "busiest": 5404.3923,
+        "made": 48721.6755
+      },
+      "late": {
+        "opening": 0.9958,
+        "stock": 0.7452,
+        "swing": 799.4407,
+        "busiest": 4357.9098,
+        "made": 32402.403
+      },
+      "all": {
+        "opening": 0.8297,
+        "stock": 1.0128,
+        "swing": 872.6665,
+        "busiest": 5404.3923,
+        "made": 81124.0785
+      }
+    },
+    {
+      "learn": 0.1,
+      "react": 1.0,
+      "early": {
+        "opening": 0.6777,
+        "stock": 0.7958,
+        "swing": 1256.1896,
+        "busiest": 5624.5906,
+        "made": 48700.6782
+      },
+      "late": {
+        "opening": 0.9886,
+        "stock": 0.6782,
+        "swing": 1022.0011,
+        "busiest": 4662.4583,
+        "made": 32528.3368
+      },
+      "all": {
+        "opening": 0.8088,
+        "stock": 0.9472,
+        "swing": 1168.2958,
+        "busiest": 5624.5906,
+        "made": 81229.015
+      }
+    },
+    {
+      "learn": 0.2,
+      "react": 0.25,
+      "early": {
+        "opening": 0.8151,
+        "stock": 1.0954,
+        "swing": 421.4829,
+        "busiest": 5104.8102,
+        "made": 49534.6902
+      },
+      "late": {
+        "opening": 1.2006,
+        "stock": 0.8768,
+        "swing": 409.3721,
+        "busiest": 3461.3271,
+        "made": 31184.7951
+      },
+      "all": {
+        "opening": 0.9703,
+        "stock": 1.3121,
+        "swing": 417.6093,
+        "busiest": 5104.8102,
+        "made": 80719.4853
+      }
+    },
+    {
+      "learn": 0.2,
+      "react": 0.5,
+      "early": {
+        "opening": 0.724,
+        "stock": 0.9092,
+        "swing": 698.9701,
+        "busiest": 5295.9824,
+        "made": 48552.1999
+      },
+      "late": {
+        "opening": 1.1161,
+        "stock": 0.8392,
+        "swing": 648.9692,
+        "busiest": 4105.9332,
+        "made": 32170.6801
+      },
+      "all": {
+        "opening": 0.8733,
+        "stock": 1.0448,
+        "swing": 681.1368,
+        "busiest": 5295.9824,
+        "made": 80722.88
+      }
+    },
+    {
+      "learn": 0.2,
+      "react": 0.75,
+      "early": {
+        "opening": 0.6736,
+        "stock": 0.8076,
+        "swing": 1040.5885,
+        "busiest": 5471.7459,
+        "made": 48383.4255
+      },
+      "late": {
+        "opening": 1.0427,
+        "stock": 0.754,
+        "swing": 893.9165,
+        "busiest": 4553.9538,
+        "made": 32544.523
+      },
+      "all": {
+        "opening": 0.8308,
+        "stock": 0.9443,
+        "swing": 987.4357,
+        "busiest": 5471.7459,
+        "made": 80927.9485
+      }
+    },
+    {
+      "learn": 0.2,
+      "react": 1.0,
+      "early": {
+        "opening": 0.6726,
+        "stock": 0.7781,
+        "swing": 1379.1213,
+        "busiest": 5643.0447,
+        "made": 48465.3168
+      },
+      "late": {
+        "opening": 1.0232,
+        "stock": 0.6792,
+        "swing": 1114.2215,
+        "busiest": 4835.3073,
+        "made": 32641.9855
+      },
+      "all": {
+        "opening": 0.8207,
+        "stock": 0.9057,
+        "swing": 1279.175,
+        "busiest": 5643.0447,
+        "made": 81107.3023
+      }
+    },
+    {
+      "learn": 0.3,
+      "react": 0.25,
+      "early": {
+        "opening": 0.7609,
+        "stock": 1.0063,
+        "swing": 530.7259,
+        "busiest": 5181.9211,
+        "made": 48946.3856
+      },
+      "late": {
+        "opening": 1.2051,
+        "stock": 0.8804,
+        "swing": 503.8736,
+        "busiest": 3727.8638,
+        "made": 31622.8422
+      },
+      "all": {
+        "opening": 0.9098,
+        "stock": 1.1505,
+        "swing": 519.814,
+        "busiest": 5181.9211,
+        "made": 80569.2278
+      }
+    },
+    {
+      "learn": 0.3,
+      "react": 0.5,
+      "early": {
+        "opening": 0.6812,
+        "stock": 0.8376,
+        "swing": 824.0009,
+        "busiest": 5360.7121,
+        "made": 48216.2466
+      },
+      "late": {
+        "opening": 1.0881,
+        "stock": 0.8326,
+        "swing": 748.2507,
+        "busiest": 4355.2838,
+        "made": 32546.0606
+      },
+      "all": {
+        "opening": 0.8558,
+        "stock": 0.9734,
+        "swing": 795.5305,
+        "busiest": 5360.7121,
+        "made": 80762.3072
+      }
+    },
+    {
+      "learn": 0.3,
+      "react": 0.75,
+      "early": {
+        "opening": 0.651,
+        "stock": 0.7623,
+        "swing": 1175.175,
+        "busiest": 5536.5275,
+        "made": 48196.6443
+      },
+      "late": {
+        "opening": 1.0303,
+        "stock": 0.7483,
+        "swing": 989.1917,
+        "busiest": 4756.5571,
+        "made": 32794.4691
+      },
+      "all": {
+        "opening": 0.825,
+        "stock": 0.9025,
+        "swing": 1106.3994,
+        "busiest": 5536.5275,
+        "made": 80991.1134
+      }
+    },
+    {
+      "learn": 0.3,
+      "react": 1.0,
+      "early": {
+        "opening": 0.6713,
+        "stock": 0.7575,
+        "swing": 1505.7055,
+        "busiest": 5649.7358,
+        "made": 48356.9229
+      },
+      "late": {
+        "opening": 1.0134,
+        "stock": 0.666,
+        "swing": 1206.4734,
+        "busiest": 5005.8187,
+        "made": 32816.6139
+      },
+      "all": {
+        "opening": 0.8303,
+        "stock": 0.8878,
+        "swing": 1392.9251,
+        "busiest": 5649.7358,
+        "made": 81173.5367
+      }
+    },
+    {
+      "learn": 0.5,
+      "react": 0.25,
+      "early": {
+        "opening": 0.6985,
+        "stock": 0.8618,
+        "swing": 758.4812,
+        "busiest": 5337.8234,
+        "made": 48354.3388
+      },
+      "late": {
+        "opening": 1.1066,
+        "stock": 0.8396,
+        "swing": 699.1634,
+        "busiest": 4234.8807,
+        "made": 32369.2147
+      },
+      "all": {
+        "opening": 0.8477,
+        "stock": 0.9834,
+        "swing": 736.912,
+        "busiest": 5337.8234,
+        "made": 80723.5536
+      }
+    },
+    {
+      "learn": 0.5,
+      "react": 0.5,
+      "early": {
+        "opening": 0.6644,
+        "stock": 0.7653,
+        "swing": 1088.1468,
+        "busiest": 5509.2479,
+        "made": 48014.7557
+      },
+      "late": {
+        "opening": 1.0194,
+        "stock": 0.7814,
+        "swing": 945.6065,
+        "busiest": 4756.4937,
+        "made": 32952.5414
+      },
+      "all": {
+        "opening": 0.8403,
+        "stock": 0.9051,
+        "swing": 1035.8234,
+        "busiest": 5509.2479,
+        "made": 80967.2971
+      }
+    },
+    {
+      "learn": 0.5,
+      "react": 0.75,
+      "early": {
+        "opening": 0.6678,
+        "stock": 0.7378,
+        "swing": 1429.5967,
+        "busiest": 5625.0014,
+        "made": 48181.9483
+      },
+      "late": {
+        "opening": 0.9916,
+        "stock": 0.6886,
+        "swing": 1181.9682,
+        "busiest": 5077.1141,
+        "made": 32992.0864
+      },
+      "all": {
+        "opening": 0.8275,
+        "stock": 0.8702,
+        "swing": 1341.8442,
+        "busiest": 5625.0014,
+        "made": 81174.0347
+      }
+    },
+    {
+      "learn": 0.5,
+      "react": 1.0,
+      "early": {
+        "opening": 0.6995,
+        "stock": 0.7477,
+        "swing": 1695.6417,
+        "busiest": 5667.4082,
+        "made": 48383.6006
+      },
+      "late": {
+        "opening": 1.0322,
+        "stock": 0.6622,
+        "swing": 1373.0855,
+        "busiest": 5266.023,
+        "made": 32954.3554
+      },
+      "all": {
+        "opening": 0.8427,
+        "stock": 0.8723,
+        "swing": 1582.639,
+        "busiest": 5667.4082,
+        "made": 81337.956
+      }
+    }
+  ],
+  "best": {
+    "learn": 0.3,
+    "react": 0.75,
+    "early": {
+      "opening": 0.651,
+      "stock": 0.7623,
+      "swing": 1175.175,
+      "busiest": 5536.5275,
+      "made": 48196.6443
+    },
+    "late": {
+      "opening": 1.0303,
+      "stock": 0.7483,
+      "swing": 989.1917,
+      "busiest": 4756.5571,
+      "made": 32794.4691
+    },
+    "all": {
+      "opening": 0.825,
+      "stock": 0.9025,
+      "swing": 1106.3994,
+      "busiest": 5536.5275,
+      "made": 80991.1134
+    }
+  },
+  "orders_swing": 1107.4501,
+  "forecast": {
+    "last week": 0.3605,
+    "average of last 4 weeks": 0.348,
+    "running average, 0.1": 0.3749,
+    "running average, 0.2": 0.3482,
+    "running average, 0.3": 0.3385,
+    "running average, 0.5": 0.3351
+  },
+  "weekdays": [
+    {
+      "weekday": "Sunday",
+      "orders": 30069.1871,
+      "made": 15547.0844
+    },
+    {
+      "weekday": "Monday",
+      "orders": 22709.9186,
+      "made": 16745.1296
+    },
+    {
+      "weekday": "Tuesday",
+      "orders": 19085.7906,
+      "made": 17215.5393
+    },
+    {
+      "weekday": "Wednesday",
+      "orders": 17204.2044,
+      "made": 18167.9519
+    },
+    {
+      "weekday": "Thursday",
+      "orders": 25336.9255,
+      "made": 21556.35
+    },
+    {
+      "weekday": "Friday",
+      "orders": 1.0367,
+      "made": 14221.9973
+    },
+    {
+      "weekday": "Saturday",
+      "orders": 4442.6059,
+      "made": 13558.9358
+    }
+  ],
+  "next": [
+    {
+      "product": "SOS005L04P",
+      "forecast": 631.4937,
+      "stock_gap": 72.104,
+      "make": 577.4157
+    },
+    {
+      "product": "SOS001L12P",
+      "forecast": 416.9601,
+      "stock_gap": -4.1822,
+      "make": 420.0968
+    },
+    {
+      "product": "SOS002L09P",
+      "forecast": 427.5919,
+      "stock_gap": 18.0951,
+      "make": 414.0206
+    },
+    {
+      "product": "ATN01K24P",
+      "forecast": 563.2479,
+      "stock_gap": 239.6868,
+      "make": 383.4828
+    },
+    {
+      "product": "SOS500M24P",
+      "forecast": 164.169,
+      "stock_gap": -2.4712,
+      "make": 166.0224
+    },
+    {
+      "product": "AT5X5K",
+      "forecast": 113.9728,
+      "stock_gap": 59.7419,
+      "make": 69.1663
+    },
+    {
+      "product": "POV001L24P",
+      "forecast": 134.1572,
+      "stock_gap": -6.4117,
+      "make": 138.9659
+    },
+    {
+      "product": "MAR01K24P",
+      "forecast": 109.5009,
+      "stock_gap": 33.158,
+      "make": 84.6324
+    },
+    {
+      "product": "ATN02K12P",
+      "forecast": 114.185,
+      "stock_gap": -31.0569,
+      "make": 137.4777
+    },
+    {
+      "product": "SOS003L04P",
+      "forecast": 60.3719,
+      "stock_gap": 9.771,
+      "make": 53.0436
+    },
+    {
+      "product": "POV500M24P",
+      "forecast": 74.3744,
+      "stock_gap": 1.6423,
+      "make": 73.1427
+    },
+    {
+      "product": "POV002L09P",
+      "forecast": 67.5387,
+      "stock_gap": 6.0791,
+      "make": 62.9794
+    },
+    {
+      "product": "POP001L12P",
+      "forecast": 62.8729,
+      "stock_gap": 8.0242,
+      "make": 56.8547
+    },
+    {
+      "product": "SOS008L02P",
+      "forecast": 32.0433,
+      "stock_gap": 7.137,
+      "make": 26.6906
+    },
+    {
+      "product": "POP001L12P.1",
+      "forecast": 47.5371,
+      "stock_gap": -12.1114,
+      "make": 56.6207
+    },
+    {
+      "product": "POV005L04P",
+      "forecast": 33.5209,
+      "stock_gap": -3.6409,
+      "make": 36.2515
+    },
+    {
+      "product": "SE500G24P",
+      "forecast": 23.6839,
+      "stock_gap": 6.6647,
+      "make": 18.6854
+    },
+    {
+      "product": "POP500M24P",
+      "forecast": 26.4858,
+      "stock_gap": -5.3476,
+      "make": 30.4965
+    },
+    {
+      "product": "MAR02K12P",
+      "forecast": 19.8414,
+      "stock_gap": -19.0873,
+      "make": 34.1569
+    },
+    {
+      "product": "POP002L09P",
+      "forecast": 21.3646,
+      "stock_gap": -3.647,
+      "make": 24.0999
+    },
+    {
+      "product": "MASR025K",
+      "forecast": 23.5222,
+      "stock_gap": -10.2183,
+      "make": 31.186
+    },
+    {
+      "product": "SOS250M48P",
+      "forecast": 15.385,
+      "stock_gap": 0.1029,
+      "make": 15.3078
+    },
+    {
+      "product": "POPF01L12P",
+      "forecast": 12.4514,
+      "stock_gap": -3.7592,
+      "make": 15.2708
+    },
+    {
+      "product": "POP005L04P",
+      "forecast": 6.3465,
+      "stock_gap": 1.5276,
+      "make": 5.2008
+    },
+    {
+      "product": "SOP001L12P",
+      "forecast": 6.02,
+      "stock_gap": 0.2029,
+      "make": 5.8678
+    },
+    {
+      "product": "ATWWP001K24P",
+      "forecast": 7.4389,
+      "stock_gap": 2.0388,
+      "make": 5.9098
+    },
+    {
+      "product": "MAHS025K",
+      "forecast": 7.9288,
+      "stock_gap": -4.8396,
+      "make": 11.5585
+    }
+  ]
+}
