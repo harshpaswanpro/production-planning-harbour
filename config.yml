@@ -1,0 +1,12 @@
+data: data
+
+least_tonnes: 100       # leave out products with fewer orders than this over the whole period
+first_week: 8           # weeks used only to learn from before planning starts
+test_week: 20           # settings are chosen on the weeks before this one and checked from it on
+
+# The planner. Both settings are picked from these lists by "harbour run".
+learn: [0.1, 0.2, 0.3, 0.5]        # how fast the forecast follows new orders
+react: [0.25, 0.5, 0.75, 1.0]      # share of any stock gap put right in one week
+capacity: 1.0                      # weekly limit for a product group, as a share of its best week
+
+tanks: 12               # products shown as tanks on the page
