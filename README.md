@@ -1,5 +1,7 @@
 # Production planning harbour
 
+> **How much should a factory make next week?** A simple weekly rule cut the jumps in output by 16%, but held more stock.
+
 [![tests](https://github.com/harshpaswanpro/production-planning-harbour/actions/workflows/ci.yml/badge.svg)](https://github.com/harshpaswanpro/production-planning-harbour/actions/workflows/ci.yml)
 
 How much should a factory make next week? I built a weekly planner and tested it on **221 days of real orders and production** from a large consumer goods maker. On weeks it had never seen, it cut the jumps in weekly output by 16%, but held more stock.
@@ -80,3 +82,5 @@ The tests plant known answers in a made-up factory and check that the analysis f
 The data is the [SCG dataset](https://doi.org/10.5281/zenodo.13652826) by Azmine Toushik Wasi, MD Shafikul Islam, Adipto Raihan Akib and Mahathir Mohammad Bappy, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [More about the files](data/README.md).
 
 The code is under the MIT License. This is a personal practice project, not connected to the company in the data or to any other.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
